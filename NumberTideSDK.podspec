@@ -18,8 +18,6 @@ Pod::Spec.new do |spec|
   spec.requires_arc = true
   spec.static_framework = true
   spec.module_name = 'NumberTideSDK'
-  # XCFramework 外层名称必须与内部 NumberTideSDK.framework 一致，
-  # 否则 CocoaPods 会生成错误的 -framework NumberTideSDKStatic 链接参数。
   spec.vendored_frameworks = 'NumberTideSDK.xcframework'
 
   spec.frameworks = [
