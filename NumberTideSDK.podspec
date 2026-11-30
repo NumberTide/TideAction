@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name = 'NumberTideSDK'
-  spec.version = '1.0.0'
+  spec.version = '1.0.1'
   spec.summary = 'NumberTide iOS SDK binary distribution.'
   spec.description = <<-DESC
     NumberTideSDK provides the remote configuration, WebView bridge, deep-link,
