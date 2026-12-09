@@ -1,10 +1,10 @@
 Pod::Spec.new do |spec|
   spec.name = 'NumberTideSDK'
-  spec.version = '1.0.1'
+  spec.version = '1.1.0'
   spec.summary = 'NumberTide iOS SDK binary distribution.'
   spec.description = <<-DESC
-    NumberTideSDK provides the remote configuration, WebView bridge, deep-link,
-    attribution handoff, media selection, image saving, and push handoff APIs.
+    NumberTideSDK provides remote configuration, WebView bridge, deep-link,
+    attribution, media, push, and isolated checkout WebView container support.
   DESC
   spec.homepage = 'https://github.com/NumberTide/TideAction'
   spec.license = { :type => 'Proprietary', :text => 'Copyright NumberTide. All rights reserved.' }
